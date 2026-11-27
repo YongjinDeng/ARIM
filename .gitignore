@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.nii
+*.nii.gz
+*.dcm
+*.img
+*.raw
+*.pth
+*.npz
+data/
+results/

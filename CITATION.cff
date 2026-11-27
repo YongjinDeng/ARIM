@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the ARIM manuscript and the frozen method version."
+title: "ARIM: same shape, different directional law"
+type: software
+authors:
+  - family-names: Deng
+    given-names: Yongjin
+  - family-names: Wang
+    given-names: Chengtao
+  - family-names: Pan
+    given-names: Junxi
+  - family-names: Wu
+    given-names: Shuang
+  - family-names: Bao
+    given-names: Yong
+license: MIT
+repository-code: "https://github.com/YongjinDeng/ARIM"
+version: "0.8.0"
+date-released: "2026-11-27"
+identifiers:
+  - type: url
+    value: "https://github.com/YongjinDeng/ARIM"

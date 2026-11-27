@@ -1,0 +1,70 @@
+{
+  "model": "ARIM-v3 exploratory frozen development model",
+  "seed": 20261115,
+  "directions": {
+    "nu_U": 5.0,
+    "normalizer_nodes": 4096
+  },
+  "covariate_standardization": "fit on all 10 development cases after model selection; external use requires frozen same transforms",
+  "algorithm_models": {
+    "iLK": {
+      "selected_radial_model": "R-lin_HGBfeatures",
+      "selected_direction_model": "K5_bias_transfer_plus_MIND_terrain",
+      "directions": {
+        "nu_U": 5.0,
+        "normalizer_points": 4096
+      },
+      "feature_names": [
+        "log_motion",
+        "log_lambda_min",
+        "log_lambda_mid",
+        "log_lambda_max",
+        "log_tensor_trace",
+        "tensor_anisotropy",
+        "tensor_FA",
+        "motion_weak_alignment",
+        "ncc_pred",
+        "ngf_loss_pred",
+        "mind_ssc_loss_pred",
+        "sparse_map_jacobian_det",
+        "sparse_map_strain_fro",
+        "sparse_map_min_singular",
+        "sparse_map_max_singular"
+      ],
+      "noise_sigma_hu": 11.599010339355468,
+      "c_eff": 2.6871380314373425,
+      "beta": 3.7222207831914913,
+      "kappa": 0.03858268009095421,
+      "gamma": 2.070738422153587,
+      "kappa_H": 0.5384991378670841,
+      "hbar": 0.031341858655,
+      "eta_K3_A_control": 0.6193826248483858,
+      "radial_joblib": "iLK_radial_model.joblib",
+      "selection_notes": "Radial edge selected by patient-level LOPO radial log score using one-SE and simplicity rule; K5 selected by patient-equal conditional-direction log score. Boundary flags and LOPO instability are reported; gamma is not a physical ratio."
+    },
+    "Elastix": {
+      "selected_radial_model": "R-spline",
+      "selected_direction_model": "K5_bias_transfer_plus_MIND_terrain",
+      "directions": {
+        "nu_U": 5.0,
+        "normalizer_points": 4096
+      },
+      "feature_names": [
+        "log_motion",
+        "mind_ssc_loss_pred",
+        "log_match_tension",
+        "log_terrain_fit_error"
+      ],
+      "noise_sigma_hu": 11.599010339355468,
+      "c_eff": 0.34336540680570055,
+      "beta": 0.31897429986573006,
+      "kappa": 0.04764780311035287,
+      "gamma": 10.000000000000002,
+      "kappa_H": 6.904612949400133,
+      "hbar": 0.12012051543,
+      "eta_K3_A_control": 1.9544579214409759,
+      "radial_joblib": "Elastix_radial_model.joblib",
+      "selection_notes": "Radial edge selected by patient-level LOPO radial log score using one-SE and simplicity rule; K5 selected by patient-equal conditional-direction log score. Boundary flags and LOPO instability are reported; gamma is not a physical ratio."
+    }
+  }
+}

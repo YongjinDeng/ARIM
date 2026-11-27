@@ -1,0 +1,27 @@
+{
+  "original_commit": "a81fe5a359f48e4aad54b9f47c7a4540807f2c10",
+  "original_tag": "arim-final-candidate-freeze-20261124",
+  "source_archive_members": [
+    {
+      "member": "02_METHODS/02_Code/core/arim_model.py",
+      "sha256": "7fdae8f6700d06cb08a286a3b84b81ff167bfc749183449a3131a9b575f03d05"
+    },
+    {
+      "member": "02_METHODS/02_Code/ARIM_Independent_Information/run_independent_information.py",
+      "sha256": "e39cb1d7d52746cf0d7b96e613122394ee60a710aa8bc1b332be7a1fd4ebb9b9"
+    },
+    {
+      "member": "02_METHODS/02_Code/ARIM_FINAL_NLST_CONFIRMATION/nlst_production.py",
+      "sha256": "d275a239ba60fbb04cb29419bfb1e638db9f991f8c795155d53b4bd076d6aad1"
+    },
+    {
+      "member": "02_METHODS/02_Code/core/arim_reference.py",
+      "sha256": "aef0b7c3da8eede2ef198d96f0a1da5fab5eb94f4a5f923c91a495631b73d279"
+    },
+    {
+      "member": "02_METHODS/04_Models/ARIM_v3/arim_v3_full_data_model.json",
+      "sha256": "c2f7c3e5fd7857d707191b75761aab73d08b07e80d1feae1feff429c36ff4047"
+    }
+  ],
+  "adaptations": "Extracted _k5 with explicit parameter argument, extracted acg_score and patient statistics verbatim, conditional scorer adapted from ARIMV3, shape parameters subset only; no refit."
+}
